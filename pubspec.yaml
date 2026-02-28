@@ -1,0 +1,32 @@
+name: daraz_clone
+description: Daraz-style product listing with single-scroll sliver architecture.
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP client for calling FakeStore API
+  http: ^1.1.0
+
+  # State management: notifies UI when data changes
+  provider: ^6.1.1
+
+  # Caches product images so they don't re-download on every scroll
+  cached_network_image: ^3.3.0
+
+  # Saves login token so user stays logged in after app restart
+  shared_preferences: ^2.2.2
+
+  # Loading skeleton animation while data is fetching
+  shimmer: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
